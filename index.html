@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>AS7 68079865 Apichai Theprak</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="L7.css">
+</head>
+
+<body>
+
+<header>
+<nav class="navbar">
+
+<div class="logo">Apichai Theprak</div>
+
+<div class="menu-toggle" id="menu-toggle">☰</div>
+
+<ul class="menu" id="menu"> 
+<li><a href="#">หน้าแรก</a></li>
+<li><a href="#">ข้อมูลบริษัท</a></li>
+<li><a href="#">บริการ</a></li>
+<li><a href="#">เกี่ยวกับเรา</a></li>
+</ul>
+
+</nav>
+</header>
+
+<div class="video-container">
+<video autoplay muted loop class="background-video" id="bgVideo">
+<source src="VDO/203923-922675870_medium.mp4" type="video/mp4">
+</video>
+</div>
+
+<div class="form-wrapper">
+<div class="form-card">
+
+<h2>แบบฟอร์มลงทะเบียน</h2>
+
+<form>
+
+<label>ชื่อ-นามสกุล:</label>
+<input type="text" placeholder="กรุณากรอกชื่อ-นามสกุล" required>
+
+<label>อีเมล:</label>
+<input type="email" placeholder="example@domain.com" required>
+
+<label>รหัสผ่าน:</label>
+<input type="password" required>
+
+<label>เพศ:</label>
+<div class="gender">
+<input type="radio" name="gender"> ชาย
+<input type="radio" name="gender"> หญิง
+</div>
+
+<label>ตำแหน่ง:</label>
+<select class="form-select">
+<option>Web Development</option>
+<option>Web Design</option>
+<option>Programmer</option>
+</select>
+
+<div class="btn-group">
+<button type="submit" class="btn-submit">ลงทะเบียน</button>
+<button type="reset" class="btn-reset">ล้างข้อมูล</button>
+</div>
+
+</form>
+
+</div>
+</div>
+
+<div class="video-controls">
+<button onclick="playVideo()">Play</button>
+<button onclick="stopVideo()">Stop</button>
+</div>
+
+<script>
+
+let video = document.getElementById("bgVideo");
+
+function playVideo(){
+video.play();
+}
+
+function stopVideo(){
+video.pause();
+}
+
+const toggle = document.getElementById("menu-toggle");
+const menu = document.getElementById("menu");
+
+toggle.addEventListener("click",function(){
+menu.classList.toggle("show");
+});
+
+</script>
+
+</body>
+</html>
